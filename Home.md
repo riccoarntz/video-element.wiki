@@ -14,7 +14,7 @@
 `
 this.videoPlayer
       .setSrc({
-        src: `static/video.mp4`,
+        src: 'static/video.mp4',
       })
       .then(() => {
  
