@@ -38,3 +38,4 @@ videoPlayer.setSrc({
 * `replay`: `void`: Will restart the video at a currentTime of `0`.
 * `togglePlay`: `void`: Will toggle the play/pause state.
 * `progress(number)`: `void`: allows a number between `[0-1]`.
+* `dispose`: `void`: disposes.
