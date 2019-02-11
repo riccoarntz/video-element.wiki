@@ -17,7 +17,7 @@ this.videoPlayer
         src: `static/video.mp4`,
       })
       .then(() => {
-        // loading done
+ 
         this.videoPlayer.play();
 
         this.videoPlayer.getDuration().then(value => {
