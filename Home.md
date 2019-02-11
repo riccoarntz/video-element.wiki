@@ -18,7 +18,7 @@ const videoPlayer = new VideoElement(<HTMLElement>element.querySelector('.js-pla
 * `loop`: [`true/false`], allows the player to loop
 * `muted`: [`true/false`], allows the player to muted
 * `preloadAttribute`: [`VideoPreloadValue.AUTO`, `VideoPreloadValue.META_DATA`, `VideoPreloadValue.NONE`], allows the player to use the native/default html5 preload attribute.
-* `requireClickListener`: [`true/false`], fix/workaround for autoplaying a video with sound. This will attach a click-listener to the window which will do a play and pause directly. After this click is catched we can auto-play/call the play-method directly to any video-source within this instance.
+* `requireClickListener`: [`true/false`], fix/workaround for autoplaying a video with sound. This will attach a click-listener to the `window` which will do a `play` and `pause` directly. After this click is catched we can auto-play/call the play-method directly to any video-source within this instance.
 
 # Set a video source
 the `setSrc` method is resolved when the video is fully preloaded(`preloadWithXHR`), or when it's native `canplay` event is triggered.
