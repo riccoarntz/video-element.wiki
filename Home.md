@@ -1,4 +1,4 @@
-# constructing
+## Constructing
 ```typescript 
 const videoPlayer = new VideoElement(<HTMLElement>element.querySelector('.js-player'), {
    preloadWithXHR: true,
@@ -7,10 +7,11 @@ const videoPlayer = new VideoElement(<HTMLElement>element.querySelector('.js-pla
    playsInline: true,
    preloadAttribute: VideoPreloadValue.NONE
    requireClickListener: true,
-});```
+});
+```
 
 
-# set source
+## Set video source
 ```typescript 
 videoPlayer.setSrc({
    src: 'static/video.mp4',
