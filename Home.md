@@ -34,7 +34,7 @@ videoPlayer.setSrc({
 ```
 
 # Methods
-* `setSrc`: `Promise<void>`: Method is resolved when the video is fully preloaded(`preloadWithXHR`), or when it's native `canplay` event is triggered.
+* `setSrc(video: IVideo, preloadWithXHR: boolean)`: `Promise<void>`: Method is resolved when the video is fully preloaded(`preloadWithXHR`), or when it's native `canplay` event is triggered.
 * `getDuration`: `Promise<number>`: Sometimes the duration method is called too soon for the API and it returns `NaN`. This method is a work-around that will run an interval until the API is ready for returning it's actual duration. Once this method is called after setting a new `src`, you can call the native `duration` method again.
 * `replay`: `void`: Will restart the video at a currentTime of `0`.
 * `togglePlay`: `void`: Will toggle the play/pause state.
