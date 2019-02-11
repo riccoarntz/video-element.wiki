@@ -42,3 +42,10 @@ videoPlayer.setSrc({
 * `togglePlay`: `void`: Will toggle the play/pause state.
 * `progress(number)`: `void`: allows a number between `[0-1]`.
 * `dispose`: `void`: disposes.
+
+# Enums
+## VideoPreloadValue
+* `AUTO`: auto
+* `META_DATA`: metadata
+* `NONE`: none,
+
