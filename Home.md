@@ -11,7 +11,7 @@ const videoPlayer = new VideoElement(<HTMLElement>element.querySelector('.js-pla
 ```
 
 ## IVideoElementOptions
-* `preloadWithXHR`: `[true/false]`, will preload the video completely with a XHR-request
+* `preloadWithXHR`: `[true/false]`, will preload the video completely with a XHR-request and stores the `blob` in a variable in case it's requested a 2nd time later.
 * `playsInline`: `[true/false]`, allows the video-player to play inline
 * `loop`: `[true/false]`, allows the player to loop
 * `muted`: `[true/false]`, allows the player to muted
