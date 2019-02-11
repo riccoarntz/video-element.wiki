@@ -1,4 +1,6 @@
 # Constructing
+`constructor(container: HTMLElement, options?: IVideoElementOptions)`
+
 ```typescript 
 const videoPlayer = new VideoElement(<HTMLElement>element.querySelector('.js-player'), {
    preloadWithXHR: true,
@@ -9,11 +11,6 @@ const videoPlayer = new VideoElement(<HTMLElement>element.querySelector('.js-pla
    requireClickListener: true,
 });
 ```
-
-## Constructor Options
-`constructor(container, options)`
-* `container`: HTMLElement
-* `options`?: IVideoElementOptions
 
 ## IVideoElementOptions
 * `preloadWithXHR`: `[true/false]`, will preload the video completely with a XHR-request and stores the `blob` in a variable in case it's requested a 2nd time later.
