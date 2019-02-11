@@ -1,21 +1,21 @@
 # constructing
-const videoPlayer = new VideoElement(<HTMLElement>element.querySelector('.js-player'), {
-      preloadWithXHR: true,
-      loop: false,
-      muted: true,
-      playsInline: true,
-      preloadAttribute: VideoPreloadValue.NONE
-      requireClickListener: true,
-   });
+`const videoPlayer = new VideoElement(element.querySelector('.js-player'), {`
+   `preloadWithXHR: true,`
+   `loop: false,`
+   `muted: true,`
+   `playsInline: true,`
+   `preloadAttribute: VideoPreloadValue.NONE`
+   `requireClickListener: true,`
+`});`
 
 
 # set source
-`videoPlayer.setSrc({
-   src: 'static/video.mp4',
-}).then(() => {
-   videoPlayer.play();
+`videoPlayer.setSrc({`
+   `src: 'static/video.mp4',`
+`}).then(() => {`
+   `videoPlayer.play();`
 
-   videoPlayer.getDuration().then(value => {
-     duration = value;
-   });
-});`
+   `videoPlayer.getDuration().then(value => {`
+     `duration = value;`
+   `});`
+`});`
