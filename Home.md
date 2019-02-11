@@ -16,6 +16,7 @@ const videoPlayer = new VideoElement(<HTMLElement>element.querySelector('.js-pla
 videoPlayer.setSrc({
    src: 'static/video.mp4',
 }).then(() => {
+   // loaded or ready
    videoPlayer.play();
 
    videoPlayer.getDuration().then(value => {
